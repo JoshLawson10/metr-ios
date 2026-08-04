@@ -8,14 +8,22 @@
 import SwiftUI
 
 struct ContentView: View {
+    @State private var setlistStore = SetlistStore()
+
     var body: some View {
-        VStack {
-            Image(systemName: "globe")
-                .imageScale(.large)
-                .foregroundStyle(.tint)
-            Text("Hello, world!")
+        TabView {
+            Tab(AppTab.home.title, systemImage: AppTab.home.systemImage) {
+                HomeView()
+            }
+            Tab(AppTab.setlist.title, systemImage: AppTab.setlist.systemImage) {
+                SetlistView()
+            }
+            Tab(AppTab.library.title, systemImage: AppTab.library.systemImage) {
+                LibraryView()
+            }
         }
-        .padding()
+        .tint(Color.appSecondary)
+        .environment(setlistStore)
     }
 }
 

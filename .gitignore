@@ -1,0 +1,11 @@
+# Xcode
+xcuserdata/
+*.xcuserstate
+DerivedData/
+*.moved-aside
+
+# macOS
+.DS_Store
+
+# API keys — see Secrets.example.swift for setup
+metr/Config/Secrets.swift

@@ -9,9 +9,14 @@ import SwiftUI
 
 @main
 struct metrApp: App {
+    init() {
+        FontRegistrar.registerCustomFonts()
+    }
+
     var body: some Scene {
         WindowGroup {
             ContentView()
+                .preferredColorScheme(.dark)
         }
     }
 }
